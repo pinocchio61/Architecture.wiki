@@ -1,4 +1,3 @@
-# System Overview
 ## Certifying Speech Authenticity
 
 Data61 is an Australian government research organization. Our team’s mission is to create a solution for Data61 to certify speech authenticity by utilizing blockchain technologies. The goal of the project is to further the reputation of Data61 in the blockchain area among the academic fields and scholars. 
