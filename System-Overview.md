@@ -19,7 +19,10 @@ Our project verifies speech authenticity for public speaking events. To do this,
 ### Visitor
 * As a visitor, I can check the authenticity of any speech available on Pinocchio
 * As a visitor, I can search for media files based on keywords or a sentence to see the full transcripts so the visitor can better understand the context
-* As a visitor, I can cite a piece of specific content from Pinocchio.
+* As a visitor, I can cite a piece of specific content from Pinocchio
+
+[Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
+
 
 
 
