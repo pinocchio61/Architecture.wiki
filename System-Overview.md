@@ -22,6 +22,7 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * As a visitor, I can cite a piece of specific content from Pinocchio
 
 [Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
+[[images/UseCase.png]]
 
 
 
