@@ -8,5 +8,6 @@
 * [Top Level C&C View](https://github.com/pinocchio61/Architecture/wiki/Top-Level-C&C-View) 
 
 ### Experiments
-* [Speech-to-text Transcription]()
+* [Experiment Template]()
+* [Speech-to-text Transcription](https://github.com/pinocchio61/Architecture/wiki/Speech-to-text-Transcription)
 * [Distributed File System]()
