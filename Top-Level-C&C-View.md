@@ -6,17 +6,31 @@
 
 **Mobile App**
 
-This application represents the user interface written in [React Native](https://facebook.github.io/react-native/). It communicates with the self-host services in HTTP to achieve high performance in auto-transcription and query indexed transcriptions. 
+This application represents the user interface written in [React Native](https://facebook.github.io/react-native/). It communicates with the self-host services in HTTP to achieve high performance in auto-transcription and transcriptions query. 
 It communicates with the distributed web in two ways:
 1. Read: To query data from the blockchain, use [Web3](https://web3js.readthedocs.io/en/1.0/) to interact with the Ethereum Node
-2. Write: To deploy or execute a [Smart Contract](https://blockchainhub.net/smart-contracts/), besides using Web3, end users need an identity(public key/private key) to write to the Ethereum
+2. Write: To deploy or execute a [Smart Contract](https://blockchainhub.net/smart-contracts/), besides using Web3, end users need an identity(public key/private key) to write to the Ethereum Network
 
 **FileProcess Service**
 
-This is a self-host backend service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be [AWS Transcribe](https://aws.amazon.com/transcribe/), [CMU Sphinx](https://cmusphinx.github.io/) 
+This is a self-host service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)), or open source libraries([CMU Sphinx](https://cmusphinx.github.io/))
 
 **Search Service**
 
-This is a self-host backend service to provide search capability to the end users. It periodically pulls the updates of the verified transcriptions from the distributed web and then saves them into **Verified Transcriptions**. The Search Service may index all the files and provide **queryQuote** function, similar to [ElasticSearch](https://www.elastic.co/)
+This is a self-host service to provide search capability to the end users. It periodically pulls the updates of the verified transcriptions from the distributed web and then saves them into **Verified Transcriptions**. The Search Service indexes all the files and provides **queryQuote** function, similar to [ElasticSearch](https://www.elastic.co/)
 
+**Identity Manager**
 
+This client-side application manages the identities of the end-user, such as private/public key pairs. The end-user would use the key to sign the message written to the blockchain. Wallet([Trust Wallet](https://trustwallet.com/dapp)) and Bridge([MetaMask](https://metamask.io/)) are both identity managers
+
+**Blockchain Infrastructure Provider**
+
+Instead of a self-owned blockchain node, a blockchain provider is a proxy between the mobile application and the distributed web. It provides fast, scalable and easy-to-use APIs to access the distributed systems. One example is [Infura](https://infura.io/)
+
+**Blockchain network with Smart Contract**
+
+The blockchain infrastructure: [Ethereum](https://www.ethereum.org/) or [Hyperledger](https://www.hyperledger.org/)
+
+**Distributed File System**
+
+Since blockchain is not efficient to store large trunks of data, a distributed file system is introduced along with blockchain, for example, [IPFS](https://ipfs.io)
