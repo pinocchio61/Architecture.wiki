@@ -36,16 +36,6 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * Response: New component is integrated and operational
 * Response Measure: It will take “X” person-months of efforts
 
-***
-
-* Priority: High
-* Stimulus: Requirement to add the incentive mechanism
-* Source: Client
-* Environment: Design time
-* Artifacts: System
-* Response: Create, test, and deploy the new requirement
-* Response Measure: It will take “X” person-months of efforts / Y modules will be impacted
-
 ### Security
 * Priority: High
 * Stimulus: Data corruption (Data integrity)/ Tamper with the audio/transcription / Identity theft / Voting manipulation
