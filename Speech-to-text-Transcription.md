@@ -6,11 +6,11 @@ As a crowdsourced speech verification platform, speech transcribing is a key fun
 
 There are various ways to enable speech transcribing, and we mainly investigated 3 categories:
 1. Cloud solution
-2. Open-source
-3. Library
+2. Open-source libraries
+3. Built-in APIs
 
 ## Description of the Experiment
-To select the most suitable speech-to-text transcription solution, we have conducted experiment to compare different solutions in the following 4 criteria:
+To select the most suitable speech-to-text transcription solution, we have conducted an experiment to compare different solutions in the following 4 criteria:
 * Accuracy
 * Cost
 * Ease to use/develop
@@ -60,7 +60,7 @@ _Results based on the testing data._
 
 [Other open-source solutions](https://fosspost.org/lists/open-source-speech-recognition-speech-to-text)
 
-### Library: 
+### Built-in APIs: 
 _Results based on research only._
 1. Speech Framework on iOS
 * Accuracy: Not investigate
@@ -86,4 +86,4 @@ Limitations:
 Other: Cross-platform app development SDK (Reactive Native/Flutter), which indirectly call on the native APIs. So pros and cons are the same as the above.
 
 ## Engineer's Recommendations
-Amazon Transcribe Service is the most suitable solution to the Pinocchio platform given its high accuracy and ease to use. Since a 2-hour speech will only cost $3, this is not a major concern in current development phase.
+Amazon Transcribe Service is the most suitable solution to the Pinocchio platform given its high accuracy and ease to use. Since a 2-hour speech will only cost $3, this is not a major concern in the current development phase.
