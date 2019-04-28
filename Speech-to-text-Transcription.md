@@ -14,7 +14,7 @@ To select the most suitable speech-to-text transcription solution, we have condu
 * Accuracy
 * Cost
 * Ease to use/develop
-* Speed
+* Task time
 
 We have also considered if the selected tool is compatible with existing system architecture and tradeoffs.
 
@@ -29,16 +29,32 @@ Clients need a transcription tool works for mobile application with at least 80%
 _Experiment results and decision._
 
 ## Summary of Findings
-### Cloud Solution: Amazon Transcribe
+_Only based on the experiment of one audio file described above._
+### Cloud Solution: [Amazon Transcribe](https://aws.amazon.com/transcribe/)
+* Accuracy: 100%
+* Cost: $0.0004/s * 29s = $0.0116
+* Ease to use/develop: easy
+* Task time: duration of transcribing 62s (for a 2-hour speech, cost = ~$3)
 
-Other options: Google Cloud, Text-to-Speech, [IBM](https://www.ibm.com/watson/services/speech-to-text/), Microsoft Bing Speech to text
-### Open-source Solution: CMU Sphinx
+Amazon Transcribe Service has following limitations:
+Language: English(different accents), Spanish, Portuguese, Italian, French
+Format: mp3, mp4, wav, flac
+Maximum audio file length: 4 hours
+Maximum audio size: 2GB
+The maximum size of a custom vocabulary: 50KB
+
+
+Other options: [Google Cloud Text-to-Speech](https://cloud.google.com/text-to-speech/), [IBM Watson Speech-to-text](https://www.ibm.com/watson/services/speech-to-text/), [Microsoft Bing Speech to text](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/)
+
+### Open-source Solution: [CMU Sphinx](https://cmusphinx.github.io/)
+
 
 ### Library: 
 1. Speech Framework on iOS
 
 2. Speech Recognizer API on Android
 
+Other option: Cross-platform app development SDK (Reactive Native/Flutter), which indirectly call on the native APIs. So pros and cons are the same as the above.
 
 ## Engineer's Recommendations
-
+Amazon Transcribe
