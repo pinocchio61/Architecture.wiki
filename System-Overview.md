@@ -24,6 +24,12 @@ Our project verifies speech authenticity for public speaking events. To do this,
 [Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
 [[images/UseCase.png]]
 
+## Constraints
+
+* Blockchain must be the underlying technology
+* Mobile applications are highly preferred
+* Access to limited budget
+
 ## Quality Attributes
 
 ### Modifiability
