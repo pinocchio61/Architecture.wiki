@@ -33,7 +33,7 @@ _Experiment results and decision._
 
 ## Summary of Findings
 ### Cloud Solution: [Amazon Transcribe](https://aws.amazon.com/transcribe/)
-_Results based on the experiment of one audio file described above._
+_Results based on the testing data._
 * Accuracy: 100%
 * Cost: $0.0004/s * 29s = $0.0116
 * Ease to use/develop: easy
@@ -49,7 +49,7 @@ Amazon Transcribe Service has following limitations:
 Other cloud solutions: [Google Cloud Text-to-Speech](https://cloud.google.com/text-to-speech/), [IBM Watson Speech-to-text](https://www.ibm.com/watson/services/speech-to-text/), [Microsoft Bing Speech to text](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/)
 
 ### Open-source Solution: [CMU Sphinx](https://cmusphinx.github.io/)
-_Results based on the experiment of one audio file described above._
+_Results based on the testing data._
 * Accuracy: 20%
 * Cost: free
 * Ease to use/develop: complex
