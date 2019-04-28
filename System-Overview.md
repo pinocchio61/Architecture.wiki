@@ -52,7 +52,7 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * Environment: Runtime
 * Artifacts: System
 * Response: New component is integrated and operational
-* Response Measure: It will take “X” person-months of efforts
+* Response Measure: It will take “10” (one sprint) person-days of efforts
 
 
 ### Performance
