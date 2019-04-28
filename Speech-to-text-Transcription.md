@@ -31,7 +31,7 @@ _Experiment results and decision._
 ## Summary of Findings
 ### Cloud Solution: Amazon Transcribe
 
-Other options: Google Cloud, Text-to-Speech, , Microsoft Bing Speech to text
+Other options: Google Cloud, Text-to-Speech, [IBM](https://www.ibm.com/watson/services/speech-to-text/), Microsoft Bing Speech to text
 ### Open-source Solution: CMU Sphinx
 
 ### Library: 
