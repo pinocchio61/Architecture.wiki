@@ -28,28 +28,32 @@ Our project verifies speech authenticity for public speaking events. To do this,
 
 * Blockchain must be the underlying technology
 * Mobile applications are highly preferred
-* Access to limited budget
+* Access to a limited budget
 
 ## Quality Attributes
+
+### Security
+* Priority: High
+* Stimulus: 
+     - Voting manipulation
+     - Tamper with the audio/transcription
+     - Identity theft
+* Source: Malicious users
+* Environment: Online (normal operation)
+* Artifacts: Produced or consumed data in the system
+* Response: The system maintains an audit trail or it is impossible to corrupt the data
+* Response measure: Time to detect the attack/Percentage of attacks successfully defended
 
 ### Modifiability
 
 * Priority: High
-* Stimulus: New and improved blockchain component
+* Stimulus: New and improved auto-transcription component
 * Source: Client
 * Environment: Runtime
 * Artifacts: System
 * Response: New component is integrated and operational
 * Response Measure: It will take “X” person-months of efforts
 
-### Security
-* Priority: High
-* Stimulus: Data corruption (Data integrity)/ Tamper with the audio/transcription / Identity theft / Voting manipulation
-* Source: Malicious users
-* Environment: Online (normal operation)
-* Artifacts: Produced or consumed data in the system
-* Response: The defensive protection mechanism takes effect / Check the authenticity of the logged in user / The system maintains an audit trail
-* Response measure: Time to detect the attack/Percentage of attacks successfully defended/The impact of compromised data = importance of data compromised * quantity
 
 ### Performance
 * Priority: Medium
