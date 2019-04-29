@@ -42,14 +42,14 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * Environment: Online (normal operation)
 * Artifacts: Produced or consumed data in the system
 * Response: The system maintains an audit trail or it is impossible to corrupt the data
-* Response measure: Time to detect the attack/Percentage of attacks successfully defended
+* Response measure: Time to detect the attack/Percentage of attacks successfully defended (change later)
 
 ### Modifiability
 
 * Priority: High
 * Stimulus: New and improved auto-transcription component
 * Source: Client
-* Environment: Runtime
+* Environment: Development
 * Artifacts: System
 * Response: New component is integrated and operational
 * Response Measure: It will take “10” (one sprint) person-days of efforts
