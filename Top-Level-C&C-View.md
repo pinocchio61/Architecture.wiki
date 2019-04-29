@@ -15,7 +15,7 @@ It communicates with the distributed web in two ways:
 
 **FileProcess Service**
 
-This is a self-host service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)), or open source libraries([CMU Sphinx](https://cmusphinx.github.io/))
+This is a self-host service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)), or open source libraries([CMU Sphinx](https://cmusphinx.github.io/)). The backend services can be deployed on Virtual Machine or Serverless infrastructure.
 
 **Search Service**
 
