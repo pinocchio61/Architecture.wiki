@@ -64,4 +64,4 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * Environment: Online (normal operation)
 * Artifacts: System
 * Response: Events are processed/Search results will appear / Audio files are successfully uploaded
-* Response measure: Latency: Maximum time to return an acceptable result should not be more than X seconds, Throughput: Minimum concurrent queries should be supported in 1 second
+* Response measure: Latency: Maximum time to return an acceptable result(?) should not be more than X seconds, Throughput: Minimum concurrent queries should be supported in 1 second(?)
