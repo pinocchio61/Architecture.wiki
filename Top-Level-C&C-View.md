@@ -8,18 +8,20 @@
 
 **Mobile App**
 
-This application represents the user interface written in [React Native](https://facebook.github.io/react-native/). It communicates with the self-host services in HTTP to achieve high performance in auto-transcription and transcriptions query. 
+This application represents the user interface written in [React Native](https://facebook.github.io/react-native/). It communicates with the self-host services in HTTP/HTTPS to achieve high performance in auto-transcription services. 
 It communicates with the distributed web in two ways:
-1. Read: To query data from the blockchain, use [Web3](https://web3js.readthedocs.io/en/1.0/) to interact with the Ethereum Node
-2. Write: To deploy or execute a [Smart Contract](https://blockchainhub.net/smart-contracts/), besides using Web3, end users need an identity(public key/private key) to write to the Ethereum Network
+1. Read: To query data from the blockchain:
+    * For example, use [Web3](https://web3js.readthedocs.io/en/1.0/) to interact with the Ethereum Node
+2. Write: To deploy and execute a [Smart Contract](https://blockchainhub.net/smart-contracts/) or append data to the blockchain.
+    * For example, besides using [Web3](https://web3js.readthedocs.io/en/1.0/), end users need an identity(public key/private key) to write to the Ethereum Network.
 
 **FileProcess Service**
 
-This is a self-host service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)), or open source libraries([CMU Sphinx](https://cmusphinx.github.io/)). The backend services can be deployed on Virtual Machine or Serverless infrastructure.
+This is a self-host service to transcribe the uploaded audio files. It is asynchronous since auto-transcription is a long-running job. Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)), or open source libraries([CMU Sphinx](https://cmusphinx.github.io/)). The backend services can be deployed on Virtual Machine or [Serverless](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9) infrastructure.
 
 **Search Service**
 
-This is a self-host service to provide search capability to the end users. It periodically pulls the updates of the verified transcriptions from the distributed web and then saves them into **Verified Transcriptions**. The Search Service indexes all the files and provides **queryQuote** function, similar to [ElasticSearch](https://www.elastic.co/)
+This is a self-host service to provide search capability to the end users. It periodically pulls the updates of the verified transcriptions from the distributed web and then stores them into **Verified Transcriptions**. The Search Service indexes all the files and provides **queryQuote** function, an example can be [ElasticSearch](https://www.elastic.co/)
 
 **Identity Manager**
 
