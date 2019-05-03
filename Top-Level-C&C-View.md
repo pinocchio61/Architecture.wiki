@@ -16,6 +16,7 @@ It communicates with the distributed web in two ways:
     * For example, besides using [Web3](https://web3js.readthedocs.io/en/1.0/), end users need an identity(public key/private key) to write to the Ethereum Network.
 
 **Browser**
+
 This is a browser used mainly by the visitors to query the context of a quote or check the authenticity of a speech.
 
 **Audio Service**
@@ -23,6 +24,7 @@ This is a browser used mainly by the visitors to query the context of a quote or
 This is a self-host service to pre-process the audio before it can be transcribed and post-process it before it is viewed by the attendees. It includes downloading the file from the distributed file system, format conversion, and submitting the audio to a Cloud Transcription Service. 
 
 **Cloud Transcription Service**
+
 Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)) or remote APIs([Google Web Speech API](https://www.google.com/intl/en/chrome/demos/speech.html)). The transcription is a long-running and asynchronous job. After it is done, the Audio Service can retrieve the result.
 
 **Search Service**
@@ -42,4 +44,5 @@ Instead of a self-owned blockchain node, a blockchain provider is a proxy betwee
 The blockchain infrastructure: [Ethereum](https://www.ethereum.org/) or [Hyperledger](https://www.hyperledger.org/)
 
 **Distributed File System**
+
 Since blockchain is not efficient to store large trunks of data, a distributed file system is introduced along with blockchain, for example, [IPFS](https://ipfs.io)
