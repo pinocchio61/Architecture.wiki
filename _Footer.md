@@ -1,1 +1,0 @@
-[Table of Content](https://github.com/pinocchio61/Architecture/wiki/Table-of-Contents)
