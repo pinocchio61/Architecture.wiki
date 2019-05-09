@@ -6,43 +6,35 @@
 
 ## Element Catalog
 
-**Mobile App**
+**Mobile**
 
-This application represents the user interface written in [React Native](https://facebook.github.io/react-native/). It communicates with the self-host services in HTTP/HTTPS to achieve high performance in auto-transcription services. The mobile app is mainly used by attendees to upload audios, edit transcriptions, and vote for the transcription.
-It communicates with the distributed web in two ways:
-1. Read: To query data from the blockchain:
-    * For example, use [Web3](https://web3js.readthedocs.io/en/1.0/) to interact with the Ethereum Node
-2. Write: To deploy and execute a [Smart Contract](https://blockchainhub.net/smart-contracts/) or append data to the blockchain.
-    * For example, besides using [Web3](https://web3js.readthedocs.io/en/1.0/), end users need an identity(public key/private key) to write to the Ethereum Network.
+The client-side mobile application provides a user interface to communicate with other system elements. This is achieved by communicating, via HTTP/HTTPS, from self-hosted servers to third-party services, such as a transcription provider. The mobile application is used by attendees to upload audio, edit transcriptions, and vote on transcriptions. It interacts directly with both blockchain and distributed file system via corresponding providers.
 
-**Browser**
+**Web**
 
-This is a browser used mainly by the visitors to query the context of a quote or check the authenticity of a speech.
+Visitors are able to access our search service by a web application to query the context of a quote or check the authenticity of a speech.
 
 **Audio Service**
 
-This is a self-host service to pre-process the audio before it can be transcribed and post-process it before it is viewed by the attendees. It includes downloading the file from the distributed file system, format conversion, and submitting the audio to a Cloud Transcription Service. 
+This is a self-hosted service that performs the following three functions: audio pre-processing,  sending the pre-processed audio to the transcription provider, and post-processing the resulting transcription. 
+Pre-processing includes downloading audio files and converting them to supported formats while post-processing includes storing the results into the local file system (HashToTranscription) and transforming the result to a user-friendly format.
 
-**Cloud Transcription Service**
+**Transcription Provider**
 
-Potential providers can be cloud services([AWS Transcribe](https://aws.amazon.com/transcribe/)) or remote APIs([Google Web Speech API](https://www.google.com/intl/en/chrome/demos/speech.html)). The transcription is a long-running and asynchronous job. After it is done, the Audio Service can retrieve the result.
+Potential providers can be cloud services or open source libraries. The audio service will periodically communicate with the transcription provider to retrieve transcribed results. 
 
 **Search Service**
 
-This is a self-host service to provide search capability to the end users. It periodically pulls the updates of the verified transcriptions from the distributed web and then stores them into **Verified Transcriptions**. The Search Service indexes all the files and provides **queryQuote** function, an example can be [ElasticSearch](https://www.elastic.co/)
+This is a self-hosted service to provide search capability to end users. The service will periodically pull verified transcription updates from the distributed systems and then store them into the local file system (**Verified Transcriptions**). The Search Service indexes all of the verified transcriptions and enables web users to query these transcriptions.
 
-**Key Manager**
+**Key Management**
 
-This client-side application manages the identities of the end-user, such as private/public key pairs. The end-user would use the key to sign the message written to the blockchain. Wallet([Trust Wallet](https://trustwallet.com/dapp)) and Bridge([MetaMask](https://metamask.io/)) are both key managers
+This client-side key management application manages end-user identities, such as private/public key pairs. The end users will use their keys to sign the message written to the blockchain.
 
-**Blockchain Infrastructure Provider**
+**Blockchain Provider and Blockchain network**
 
-Instead of a self-owned blockchain node, a blockchain provider is a proxy between the mobile application and the distributed web. It provides fast, scalable and easy-to-use APIs to access the distributed systems. One example is [Infura](https://infura.io/)
+Rather than hosting a blockchain node on our own servers, a blockchain provider acts as a proxy between the mobile application and blockchain network. This provides easy-to-use APIs for blockchain interactions, such as voting for transcriptions, accessing voting results, and publishing voting contracts.
 
-**Blockchain network with Smart Contract**
+**Storage Provider and Distributed File System**
 
-The blockchain infrastructure: [Ethereum](https://www.ethereum.org/) or [Hyperledger](https://www.hyperledger.org/)
-
-**Distributed File System**
-
-Since blockchain is not efficient to store large trunks of data, a distributed file system is introduced along with blockchain, for example, [IPFS](https://ipfs.io)
+The distributed file system provides storage for both audio and transcription files. The Audio Service, Search Service, Web, and Mobile applications can retrieve a file by its corresponding hash.
