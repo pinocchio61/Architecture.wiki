@@ -1,6 +1,6 @@
 ### [[System Overview]]
 ### Views
-* [[Top Level C%26C View]]
+* [[Top Level C and C View]]
 ### Experiments
 * [[Experiment Template]]
 * [[Speech-to-text Transcription]]
