@@ -5,7 +5,7 @@ Data61 is an Australian government research organization. Our team’s mission i
 Our project verifies speech authenticity for public speaking events. To do this, we have an attendee upload a speaker’s audio file and have other attendees verify that the audio file is accurate and not modified from its original form based on the blockchain technology. This audio file is tied to a specific event in our system. A visitor to our system is able to search content, knowing that the content has not been tampered with or taken out of context.
 
 ## [Context Diagram](https://drive.google.com/file/d/1yholtzSuRwLpfeqJGT7FirsOu6_yPxvW/view?usp=sharing)
-!(ContextDiagram)[https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/ContextDiagram.png]
+![ContextDiagram](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/ContextDiagram.png)
 
 ## Functionality
 
