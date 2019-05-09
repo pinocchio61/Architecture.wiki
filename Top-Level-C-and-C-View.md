@@ -2,7 +2,7 @@
 
 [Top Level C&C View](https://drive.google.com/file/d/18N0uNBNIwT_YoqV7OK2FG6887JDjuJxC/view?usp=sharing)
 
-[[images/TopView.png]]
+![TopView](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/TopView.png)
 
 ## Element Catalog
 
