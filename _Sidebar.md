@@ -4,4 +4,4 @@
 ### Experiments
 * [[Experiment Template]]
 * [[Speech-to-text Transcription]]
-* [[Distributed File System]]
+* [[Distributed Storage]]
