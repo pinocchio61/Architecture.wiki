@@ -31,13 +31,13 @@ N/A
 
 ## Summary of Findings
 * IPFS
-** Github: https://github.com/ipfs/ipfs
-** Documentation: https://docs.ipfs.io/
-** Developer Community: https://discuss.ipfs.io
+  * Github: https://github.com/ipfs/ipfs
+  * Documentation: https://docs.ipfs.io/
+  * Developer Community: https://discuss.ipfs.io
 * Swarm
-** Github: https://github.com/ethersphere/swarm
-** Documentation: https://swarm-guide.readthedocs.io/en/latest/
-** Developer Community: N/A
+  * Github: https://github.com/ethersphere/swarm
+  * Documentation: https://swarm-guide.readthedocs.io/en/latest/
+  * Developer Community: N/A
 
 |                                 |           IPFS           |         Swarm         |
 |:-------------------------------:|:------------------------:|:---------------------:|
