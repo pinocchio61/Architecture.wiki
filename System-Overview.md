@@ -24,7 +24,7 @@ Our project verifies speech authenticity for public speaking events. To do this,
 * As a visitor, I can search for media files based on keywords or a sentence to see the full transcripts so the visitor can better understand the context
 
 [Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
-[[images/UseCase.png]]
+![UseCase](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/UseCase.png)
 
 ## Constraints
 
