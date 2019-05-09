@@ -45,6 +45,8 @@ N/A
 | Ease to use                     | Easy                     | Easy                  |
 | Reliability                     | Mature (More than 4 yrs) | PoC (More than 2 yrs) |
 | Maturity of developer community | Pretty mature and active | N/A                   |
-| Performance (Time to access)    | Less than 1 minute       | About 5 minutes       |
+| Performance (Time to access)    | About than 5 minutes     | Less than 1 minute    |
 
 ## Engineer's Recommendations
+We will recommend using IPFS. IPFS is a more reliable option since it has been developed and used for more than 4 years. Although IPFS needs a longer time to access the uploaded file, it has a more mature developer community which Swarm does not have. Comparing with IPFS, Swarm is unreliable and doesn't have the developer community. Our concern is that in such an early stage, Swarm may have some issues that haven't been solved yet and we do not have the developer community to ask help from when facing problems. Thus, we recommend that IPFS is a better solution to this project. 
+
