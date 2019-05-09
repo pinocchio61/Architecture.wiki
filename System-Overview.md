@@ -22,7 +22,6 @@ Our project verifies speech authenticity for public speaking events. To do this,
 ### Visitor
 * As a visitor, I can check the authenticity of any speech available on Pinocchio
 * As a visitor, I can search for media files based on keywords or a sentence to see the full transcripts so the visitor can better understand the context
-* As a visitor, I can cite a piece of specific content from Pinocchio
 
 [Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
 [[images/UseCase.png]]
@@ -30,25 +29,20 @@ Our project verifies speech authenticity for public speaking events. To do this,
 ## Constraints
 
 * Blockchain must be the underlying technology
-* Mobile applications are highly preferred
 * Access to a limited budget
 
 ## Quality Attributes
 
 ### Security
 * Priority: High
-* Stimulus: 
-     - Voting manipulation
-     - Tamper with the audio/transcription
-     - Identity theft
+* Stimulus: Attackers want to change the voting results
 * Source: Malicious users
 * Environment: Online (normal operation)
 * Artifacts: Produced or consumed data in the system
 * Response: The system maintains an audit trail or it is impossible to corrupt the data
-* Response measure: Time to detect the attack/Percentage of attacks successfully defended (change later)
+* Response measure: In all cases, the voting data cannot be changed
 
 ### Modifiability
-
 * Priority: High
 * Stimulus: New and improved auto-transcription component
 * Source: Client
@@ -60,9 +54,9 @@ Our project verifies speech authenticity for public speaking events. To do this,
 
 ### Performance
 * Priority: Medium
-* Stimulus: Incoming requests / The search query for the context of a quote / Upload audio to be processed
-* Source: Visitor/Uploader
+* Stimulus: The search query for the context of a quote
+* Source: Visitor
 * Environment: Online (normal operation)
 * Artifacts: System
-* Response: Events are processed/Search results will appear / Audio files are successfully uploaded
-* Response measure: Latency: Maximum time to return an acceptable result(?) should not be more than X seconds, Throughput: Minimum concurrent queries should be supported in 1 second(?)
+* Response: Search results will appear
+* Response measure: Latency: Maximum time to return an acceptable result should not be more than 8 seconds under normal load
