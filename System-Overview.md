@@ -5,6 +5,7 @@ Data61 is an Australian government research organization. Our team’s mission i
 Our project verifies speech authenticity for public speaking events. To do this, we have an attendee upload a speaker’s audio file and have other attendees verify that the audio file is accurate and not modified from its original form based on the blockchain technology. This audio file is tied to a specific event in our system. A visitor to our system is able to search content, knowing that the content has not been tampered with or taken out of context.
 
 ## Context Diagram
+[[images/ContextDiagram.png]]
 
 ## Functionality
 
@@ -15,7 +16,7 @@ Our project verifies speech authenticity for public speaking events. To do this,
 ### Attendee
 * As an attendee, I can register for an event so that I can attend that event in the future
 * As an attendee(uploader), I can upload the audio file recorded in the event so that it will be verified
-* As an attendee(uploader), I can edit the auto-generated transcript from the media file to ensure the transcript is consistent with the file
+* As an attendee(uploader), I can edit the auto-generated transcript to ensure the transcript is consistent with the file
 * As an attendee(verifier), I can vote for other unverified files uploaded by attendees
 
 ### Visitor
