@@ -2,7 +2,8 @@
 ### Views
 * [[Top Level C and C View]]
 
-### Architecture Decision Record
+### Architecture Decision Record(ADR)
+* [[ADR Template]]
 
 ### Experiments
 * [[Experiment Template]]
