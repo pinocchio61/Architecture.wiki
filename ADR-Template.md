@@ -5,6 +5,8 @@
 ## Context
 Forces that cause the decision. Describe with facts.
 
+## Investigation of different choices
+
 ## Decision
 This section describes our response to these forces. It is stated in full sentences, with active voice. "We will ..."
 
