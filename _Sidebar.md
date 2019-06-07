@@ -1,6 +1,7 @@
 ### [[System Overview]]
 ### Views
 * [[Top Level C and C View]]
+* [[pinocchioDapp Module View]]
 
 ### Architecture Decision Record(ADR)
 * [[ADR Index]]
