@@ -8,6 +8,7 @@
 * [[ADR Index]]
 * [[ADR Template]]
 * [[Backend server]]
+* [[Front end library to interact with smart contract]]
 
 ### Experiments
 * [[Experiment Template]]
