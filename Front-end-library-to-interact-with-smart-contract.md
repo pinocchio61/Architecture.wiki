@@ -1,5 +1,3 @@
-# Architecture Decision Record: Use ADRs
-
 ## Title: Front-end library to interact with smart contract
 
 ## Context
