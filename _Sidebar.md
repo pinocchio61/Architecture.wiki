@@ -8,7 +8,7 @@
 * [[ADR Index]]
 * [[ADR Template]]
 * [[Backend server]]
-* [[Backend Database]]
+* [[Backend Database: SQL vs NoSQL?]]
 * [[Front end library to interact with smart contract]]
 
 ### Experiments
