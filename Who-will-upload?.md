@@ -14,7 +14,7 @@ The comparison is:
 | Alternatives  | Organizers Upload | Attendees Upload | 
 | ------------- | ------------- | ---------------- |
 | Pros  | We can trust organizers more than we can in attendees| Crowdsourced created transcription, instead of relying on the organizer |
-|       | No synchronization issue| Can scale easily |
+|       | No synchronization issue| |
 |       | Save cost on transcriptions ||
 | Cons  | Single source of the audio | Synchronization issue among different  transcripts (global clock)|
 |       |  | Attendee incentive to upload audio content |
@@ -23,13 +23,9 @@ The comparison is:
 
 
 ## Decision
-This section describes our response to these forces. It is stated in full sentences, with active voice. "We will ..."
+
 
 ## Status
-proposed/accepted/rejected/deprecated/superceded(reference)
+proposed
 
 ## Consequences
-This section describes the resulting context, after applying the decision. All consequences should be listed here, not just the "positive" ones. A particular decision may have positive, negative, and neutral consequences, but all of them affect the team and project in the future.
-
-## Examples
-https://github.com/arachne-framework/architecture
