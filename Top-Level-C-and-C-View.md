@@ -6,18 +6,17 @@
 
 ## Element Catalog
 
-**Mobile**
+**WebApp**
 
-The client-side mobile application provides a user interface to communicate with other system elements. This is achieved by communicating, via HTTP/HTTPS, from self-hosted servers to third-party services, such as a transcription provider. The mobile application is used by attendees to upload audio, edit transcriptions, and vote on transcriptions. It interacts directly with both blockchain and distributed file system via corresponding providers.
+The client-side WebApp provides a user interface to communicate with other system elements. This is achieved by communicating, via HTTP/HTTPS, from self-hosted servers to third-party services, such as a transcription provider. The WebApp is used by attendees to upload audio, edit transcriptions, and vote on transcriptions. It interacts directly with both blockchain and distributed file system via corresponding providers.
 
-**Web**
+**Browser**
 
-Visitors are able to access our search service by a web application to query the context of a quote or check the authenticity of a speech.
+Visitors are able to access our search service by any browser to query the context of a quote or check the authenticity of a speech.
 
-**Audio Service**
+**Backend Server**
 
-This is a self-hosted service that performs the following three functions: audio pre-processing,  sending the pre-processed audio to the transcription provider, and post-processing the resulting transcription. 
-Pre-processing includes downloading audio files and converting them to supported formats while post-processing includes storing the results into the local file system (HashToTranscription) and transforming the result to a user-friendly format.
+This is a self-hosted server that performs functions, for example, machine-transcription, event management and etc. It will persist the data in some s
 
 **Transcription Provider**
 
@@ -29,7 +28,7 @@ This is a self-hosted service to provide search capability to end users. The ser
 
 **Key Management**
 
-This client-side key management application manages end-user identities, such as private/public key pairs. The end users will use their keys to sign the message written to the blockchain.
+This client-side key management application manages end-user identities, such as private/public key pairs. The end users will use their keys to sign the message written to the blockchain. It also provides a Dapp browser to interact with the WebApp.
 
 **Blockchain Provider and Blockchain network**
 
