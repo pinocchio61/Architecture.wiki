@@ -10,6 +10,7 @@
 * [[Backend server]]
 * [[Backend Database: SQL vs NoSQL?]]
 * [[Front end library to interact with smart contract]]
+* [[Who will upload?]]
 
 ### Experiments
 * [[Experiment Template]]
