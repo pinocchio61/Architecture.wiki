@@ -1,7 +1,7 @@
 ## Title: Who will upload?
 
 ## Context
-After the event finishes, there is a ["Prior Voting" phase](https://drive.google.com/file/d/1CZT-CUdhe64rXSXVaGXc2OX54Z8neT9L/view?usp=sharing), when uploading and transcribing will take place. The key question is "Who will upload the audio?". To discuss the problem, we assume that the presence in the speech has already been validated.
+After the event finishes, there is a ["Prior Voting" phase](https://drive.google.com/file/d/1CZT-CUdhe64rXSXVaGXc2OX54Z8neT9L/view), when uploading and transcribing will take place. The key question is "Who will upload the audio?". To discuss the problem, we assume that the presence in the speech has already been validated.
 
 ## Investigation of different choices
 Basically, there are two alternatives:
@@ -16,13 +16,13 @@ The comparison is:
 | Pros  | We can trust organizers more than we can in attendees| Crowdsourced created transcription, instead of relying on the organizer |
 |       | No synchronization issue| |
 |       | Save cost on transcriptions ||
-| Cons  | Single source of the audio | Synchronization issue among different  transcripts (global clock)|
+| Cons  | Single source of the audio | Synchronization issue among different transcripts (global clock)|
 |       |  | Attendee incentive to upload audio content |
 |||There might not be a full transcription for the entire event|
 |||Audio files uploaded by different attendees will have different qualities and noises involved|
 
-
 ## Decision
+Only the organizer could upload the audio and the validated attendees could upload their own versions of transcriptions. 
 
 
 ## Status
