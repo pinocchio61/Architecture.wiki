@@ -1,9 +1,7 @@
-# Architecture Decision Record: Use ADRs
-
-## Title: ADR-1-Noun
+## Title: GPS Locator
 
 ## Context
-Forces that cause the decision. Describe with facts.
+When the attendees are attending an event, they have to provide proof of presence at the event location to get the tokens for editing and voting for transcripts. 
 
 ## Investigation of different choices
 
@@ -32,13 +30,14 @@ Forces that cause the decision. Describe with facts.
   d. Bad user experience (attendee may have to switch between mobile app and web app)
 
 ## Decision
-This section describes our response to these forces. It is stated in full sentences, with active voice. "We will ..."
+We choose GPS mainly due to difference of development cost. Although asking attendees to connect to Beacon or Wifi is a more solid proof of presence at location, both options require developing a mobile app to interact with attendees' mobile devices. However, as we have decided to develop a web app and the development resource is limited, we reject Beacon and Wifi as our GPS locator. 
+
+As for QR Code, its biggest issue is none of the identity management tools (DApp browsers) supports to access a device's camera, which makes scanning QR code an impossible task. 
+
+Finally, we choose embedded GPS as our locator due to its less development cost, better user experience, and no cost from our budget. 
 
 ## Status
-proposed/accepted/rejected/deprecated/superceded(reference)
+Accepted
 
 ## Consequences
-This section describes the resulting context, after applying the decision. All consequences should be listed here, not just the "positive" ones. A particular decision may have positive, negative, and neutral consequences, but all of them affect the team and project in the future.
-
-## Examples
-https://github.com/arachne-framework/architecture
+The GPS location may be spoofed by some malicious users, so they can easily get the tokens from Pinocchio platform. We may need design further verification mechanism to prevent this from happening. 
