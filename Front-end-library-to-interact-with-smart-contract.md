@@ -1,7 +1,7 @@
 ## Title: Front-end library to interact with smart contract
 
 ## Context
-When writing data into the smart contract, you will have to wait for the confirmations from the miners to make sure the transaction is valid and is written into blockchain successfully. In this case, the confirmation is an asynchronous request and is difficult for developers to predict when the data is changed in the blockchain. Thus, we hope to find an frontend library that can make developing with smart contracts an easier job. 
+When writing data into the smart contract, you will have to wait for the confirmations from the miners to make sure the transaction is valid and is written into blockchain successfully. In this case, the confirmation is an asynchronous request and is difficult for developers to predict when the data is changed in the blockchain. Thus, we hope to find a frontend library that can make developing with smart contracts an easier job. 
 
 ## Investigation of different choices
 #### Pure Web3.js
