@@ -12,6 +12,7 @@
 * [[Front end library to interact with smart contract]]
 * [[Who will upload?]]
 * [[Identity Management]]
+* [[GPS Locator]]
 
 ### Experiments
 * [[Experiment Template]]
