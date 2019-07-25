@@ -1,5 +1,3 @@
-# Architecture Decision Record: Use ADRs
-
 ## Title: Identity Management
 
 ## Context
@@ -9,6 +7,7 @@ Secondly, when an attendee is signing in an event on our platform, he/she will h
 
 ## Investigation of different choices
 #### On computers 
+Metamask is the most lightweight and most popular tool to use on the computers, so we choose to use Metamask. 
 
 #### On mobile phones
 |                             | Coin Wallet        | Cipher Browser               | Trust Wallet  |
@@ -22,13 +21,17 @@ Secondly, when an attendee is signing in an event on our platform, he/she will h
 | Cookies (browser cache)     | Y                  | Y                            | Y             |
 
 ## Decision
-This section describes our response to these forces. It is stated in full sentences, with active voice. "We will ..."
+#### On computers 
+We choose Metamask because it is the most lightweight and most popular tool to use on the computers, so we choose to use Metamask. 
+
+#### On mobile phones
+We choose Cipher Browser at the end since one of our important requirements is accessing the devices' GPS location. When the attendees is signing in to an event, Pinocchio platform has to make sure the attendee is really at the event location. Also, Cipher Browser supports all test networks, which is helpful for our project because we will have to test our product before release it to the production environment. Thus, while Cipher Browser has least rating, we choose Cipher Browser.
 
 ## Status
-proposed/accepted/rejected/deprecated/superceded(reference)
+Accepted
 
 ## Consequences
-This section describes the resulting context, after applying the decision. All consequences should be listed here, not just the "positive" ones. A particular decision may have positive, negative, and neutral consequences, but all of them affect the team and project in the future.
+As Cipher Browser has the least ratings, we may infer that few people are using the mobile app. In this case, the staff at the event location may have to instruct the attendees to download Cipher Browser for signing in the event, which may delay the whole event. 
 
 ## Examples
 https://github.com/arachne-framework/architecture
