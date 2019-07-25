@@ -1,7 +1,7 @@
 ## Title: Backend Database - SQL vs NoSQL?
 
 ## Context
-To support functionalities that do not need the decentralized database(blockchain), we will introduce a self-hosted database into our backend. This database would store data entities, such as organizers' info, events info, and etc. Those data is not as critical as those stored on the blockchain.
+To support functionalities that do not need the decentralized database(blockchain), we will introduce a self-hosted database into our backend. This database would store data entities, such as organizers' info, events info, and etc. Those data is not as critical as those stored on the blockchain, so they are stored off-chain.
 
 ## Investigation of different choices
 ### SQL vs NoSQL
