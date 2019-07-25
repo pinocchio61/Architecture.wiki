@@ -12,7 +12,7 @@ To support functionalities that do not need the decentralized database(blockchai
 | Cons  | Bad for unstable data structures  | To support ACID is hard |
 |       | Horizontal scale is hard | Query is not very efficient |
 | On-premise | MySQL | MongoDB |
-| Cloud | AWS RDS | DynamoDB |
+| Cloud | AWS RDS | AWS DynamoDB |
 
 ## Decision
 We will adopt the NoSQL solution because:
