@@ -8,7 +8,7 @@
 * [[Module View]]
 
 #### Allocation Views
-* [[Deployment view in three envs]]
+* [[Deployment View (Three Environments)]]
 
 ### Architecture Decision Record(ADR)
 * [[ADR Index]]
