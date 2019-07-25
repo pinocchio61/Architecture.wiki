@@ -4,3 +4,5 @@ We have set up three environments, namely development, test and production. For 
 
 ![](https://github.com/pinocchio61/Architecture/blob/master/images/AllocationView.png)
 
+Refer to: [Link](https://drive.google.com/file/d/1dBuLfp5WT05mv8Xdj0vZ2RPnqBrGX4qV/view?usp=sharing)
+
