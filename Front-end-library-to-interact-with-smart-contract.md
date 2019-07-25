@@ -4,8 +4,6 @@
 When writing data into the smart contract, you will have to wait for the confirmations from the miners to make sure the transaction is valid and is written into blockchain successfully. In this case, the confirmation is an asynchronous request and is difficult for developers to predict when the data is changed in the blockchain. Thus, we hope to find an frontend library that can make developing with smart contracts an easier job. 
 
 ## Investigation of different choices
-// Since we chose React.js and Redux as our front-end development tool, the investigation also considered whether it supports 
-
 #### Pure Web3.js
 Since it's the original library that you can use to interact with smart contracts and other libraries are actually the wrappers of this library, it's the most stable and updated library we could find. However, its defect is that we would have to integrate it with our Redux data work flow on our own. It needs more time to set up at the beginning. However, it's not that difficult or complicated and it also makes things more flexible to us. Furthermore, while the biggest problem of using pure Web3.js is the [callback hell](http://callbackhell.com/), it has been solved by promisifying APIs provided in the newly released versions of Web3.js. 
 
