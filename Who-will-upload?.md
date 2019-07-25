@@ -33,3 +33,4 @@ Only the organizer could upload the audio and the validated attendees could uplo
 proposed
 
 ## Consequences
+This has a big impact on the business process and redefine how users interact with the system.
