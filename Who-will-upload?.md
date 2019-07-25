@@ -10,6 +10,8 @@ Basically, there are two alternatives:
 
 
 2. Attendees upload. [Sequence Diagram](https://drive.google.com/file/d/1kpsn9jzZEX--7sfGFqSS3mDzjwGHaA-o/view?usp=sharing)
+![](https://github.com/pinocchio61/Architecture/blob/master/images/Audio_Upload_From_Attendee(%2Borganizer).png)
+
 
 The comparison is:
 
