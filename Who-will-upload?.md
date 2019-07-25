@@ -18,7 +18,7 @@ The comparison is:
 | Alternatives  | Organizers Upload | Attendees Upload | 
 | ------------- | ------------- | ---------------- |
 | Pros  | We can trust organizers more than we can in attendees| Crowdsourced created transcription, instead of relying on the organizer |
-|       | No synchronization issue| |
+|       | No synchronization issue (Different attendees have different segments/lengths of speech recorded)| |
 |       | Save cost on transcriptions ||
 | Cons  | Single source of the audio | Synchronization issue among different transcripts (global clock)|
 |       |  | Attendee incentive to upload audio content |
