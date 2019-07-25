@@ -6,10 +6,13 @@
 
 #### Module Views
 * [[Module View]]
+* [[Smart Contract Class Diagram]]
 
 #### Allocation Views
 * [[Deployment View (Three Environments)]]
 * [[AWS Deployment View (Testing Environment)]]
+
+## Interface
 
 ### Architecture Decision Record(ADR)
 * [[ADR Index]]
