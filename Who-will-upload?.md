@@ -6,7 +6,7 @@ After the event finishes, there is an ["Editing" stage](https://drive.google.com
 ## Investigation of different choices
 Basically, there are two alternatives:
 1. Organizers upload. [Sequence Diagram](https://drive.google.com/file/d/14DBGEiBQiH-VEIbQhrpywwVvStare7hZ/view?usp=sharing)
-![](https://github.com/pinocchio61/Architecture/blob/master/Audio_Upload_From_Organizer.png)
+![](https://github.com/pinocchio61/Architecture/blob/master/images/Audio_Upload_From_Organizer.png)
 
 
 2. Attendees upload. [Sequence Diagram](https://drive.google.com/file/d/1kpsn9jzZEX--7sfGFqSS3mDzjwGHaA-o/view?usp=sharing)
