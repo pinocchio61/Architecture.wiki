@@ -1,7 +1,7 @@
 ## Title: Web App vs Mobile App
 
 ## Context
-Originally, we decided to build a mobile app for both attendees and organizers, and a web app for visitors to browse verified content. However, after we investigated possible solutions of identity management tools, we found a web app might also be a solution to support attendees and organizers. 
+Originally, we decided to build a mobile app for both attendees and organizers, and a web app for visitors to browse verified content. However, after we investigated possible solutions of identity management tools, we found a single web app might also be a solution to support attendees and organizers. 
 
 ## Investigation of different choices
 <table>
