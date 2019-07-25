@@ -32,7 +32,7 @@ Originally, we decided to build a mobile app for both attendees and organizers, 
     <td>
       <ol>
         <li>Maintain different codebases</li>
-        <li>Have to download 2 mobile apps (Pinocchio and uPort)</li>
+        <li>Have to download 2 mobile apps (Pinocchio and identity management tool)</li>
         <li>Communicate with ETH node at backend (Node.js required, cannot use DJango)</li>
         <li>Most DApps are developed in web app (more developing supports are provided)</li>
       </ol>
