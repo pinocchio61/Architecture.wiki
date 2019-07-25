@@ -11,6 +11,7 @@
 * [[Backend Database: SQL vs NoSQL?]]
 * [[Front end library to interact with smart contract]]
 * [[Who will upload?]]
+* [[Identity Management]]
 
 ### Experiments
 * [[Experiment Template]]
