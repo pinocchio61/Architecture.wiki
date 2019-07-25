@@ -9,6 +9,7 @@
 
 #### Allocation Views
 * [[Deployment View (Three Environments)]]
+* [[AWS Deployment View (Testing Environment)]]
 
 ### Architecture Decision Record(ADR)
 * [[ADR Index]]
