@@ -1,7 +1,7 @@
 ## Title: GPS Locator
 
 ## Context
-When the attendees are attending an event, they have to provide proof of presence at the event location to get the tokens for editing and voting for transcripts. 
+When the attendees are attending an event, they have to provide proof of presence at the event location to get the tokens for editing and voting for transcripts. Most attendees may use mobile devices to locate their current location. 
 
 ## Investigation of different choices
 
