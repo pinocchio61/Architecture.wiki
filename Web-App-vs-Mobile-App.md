@@ -48,7 +48,7 @@ Originally, we decided to build a mobile app for both attendees and organizers, 
 </table>
 
 ## Decision
-We decided we would build a single web app. Due to limited development resource, after our estimation of developing each component, we found that we might fail to finish the project if we chose to develop two apps. Furthermore, as most DApps nowadays were built as web apps, more development supports for building a decentralized web app could be found if we had problems when developing. If we chose to build a decentralized mobile app, we might encounter some problems unable to be solved since we had little experience in developing DApp. Thus, for the purpose of completing the project, we chose to build a single web app.
+We decided we would build a single web app. Due to limited development resource, after our estimation of developing each component, we found that we might fail to finish the project if we chose to develop two apps. Furthermore, as most DApps nowadays were built as web apps, more development supports for building a decentralized web app could be found. If we chose to build a decentralized mobile app, we might encounter some problems unable to be solved since we had little experience in developing a Dapp. Thus, for the purpose of completing the project, we chose to build a single web app.
 
 ## Status
 Accepted
