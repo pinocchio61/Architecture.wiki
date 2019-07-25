@@ -32,6 +32,3 @@ Accepted
 
 ## Consequences
 As Cipher Browser has the least ratings, we may infer that few people are using the mobile app. In this case, the staff at the event location may have to instruct the attendees to download Cipher Browser for signing in the event, which may delay the whole event. 
-
-## Examples
-https://github.com/arachne-framework/architecture
