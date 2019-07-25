@@ -23,7 +23,7 @@ Originally, we decided to build a mobile app for both attendees and organizers, 
     <td>
       <ol>
         <li>Shared codebase</li>
-        <li>The user can have multiple options of wallets</li>
+        <li>The user can have more options of wallets</li>
       </ol>
     </td>
   </tr>
@@ -31,16 +31,16 @@ Originally, we decided to build a mobile app for both attendees and organizers, 
     <td>Cons</td>
     <td>
       <ol>
-        <li>Maintain different codebases</li>
-        <li>Have to download 2 mobile apps (Pinocchio and identity management tool)</li>
-        <li>Communicate with ETH node at backend (Node.js required, cannot use DJango)</li>
-        <li>Most DApps are developed in web app (more developing supports are provided)</li>
+        <li>We have to maintain different codebases</li>
+        <li>Users have to download 2 mobile apps (Pinocchio and identity management tool)</li>
+        <li>Less development supports can be found (because most DApps are developed as web app)</li>
+        <li>Difficult to edit or vote for transcripts in a small screen</li>
       </ol>
     </td>
     <td>
       <ol>
-        <li>UX</li>
-        <li>Cannot get unique device ID (possible solution: cookies, but insecure)</li>
+        <li>Worse user experience when attendees sign in an event</li>
+        <li>Cannot get unique device ID, which breaks the rule of 1 device 1 vote</li>
       </ol>
     </td>
   </tr>
@@ -48,10 +48,10 @@ Originally, we decided to build a mobile app for both attendees and organizers, 
 </table>
 
 ## Decision
-This section describes our response to these forces. It is stated in full sentences, with active voice. "We will ..."
+We decided we would build a single web app. Due to limited development resource, after our estimation of developing each component, we found that we might fail to finish the project if we chose to develop two apps. Furthermore, as most DApps nowadays were built as web apps, more development supports for building a decentralized web app could be found if we had problems when developing. If we chose to build a decentralized mobile app, we might encounter some problems unable to be solved since we had little experience in developing DApp. Thus, for the purpose of completing the project, we chose to build a single web app.
 
 ## Status
-proposed/accepted/rejected/deprecated/superceded(reference)
+Accepted
 
 ## Consequences
-This section describes the resulting context, after applying the decision. All consequences should be listed here, not just the "positive" ones. A particular decision may have positive, negative, and neutral consequences, but all of them affect the team and project in the future.
+Because a web app could not access a device's ID, we could not verify whether an attendee had signed in to an event with his/her mobile device. In this case, we had to come up with solutions to prove an attendee's authentication to prevent Sybil attack from happening. Please check "One account one vote vs One device one vote" for more details.
