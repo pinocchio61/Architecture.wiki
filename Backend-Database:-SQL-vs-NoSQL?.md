@@ -25,7 +25,7 @@ To be specific, we will choose [Amazon DynamoDB](https://aws.amazon.com/dynamodb
 In these days, SQL and NoSQL converge with each other. For example, DynamoDB also supports transactions, which was a SQL feature. 
 
 ## Status
-proposed
+accepted
 
 ## Consequences
 The team need to integrate the database provider both in development, test, and production environments. For development, it is recommended we use a [docker image](https://aws.amazon.com/dynamodb/) to keep all the envs consistent.
