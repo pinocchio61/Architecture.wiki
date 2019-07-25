@@ -1,11 +1,12 @@
 ## Title: Who will upload?
 
 ## Context
-After the event finishes, there is a ["Prior Voting" phase](https://drive.google.com/file/d/1CZT-CUdhe64rXSXVaGXc2OX54Z8neT9L/view), when uploading and transcribing will take place. The key question is "Who will upload the audio?". To discuss the problem, we assume that the presence in the speech has already been validated.
+After the event finishes, there is an ["Editing" stage](https://drive.google.com/file/d/1CZT-CUdhe64rXSXVaGXc2OX54Z8neT9L/view), when uploading, transcribing and editing will take place. The key question is "Who will upload the audio?". To discuss the problem, we assume that the presence in the speech has already been validated.
 
 ## Investigation of different choices
 Basically, there are two alternatives:
 1. Organizers upload. [Sequence Diagram](https://drive.google.com/file/d/14DBGEiBQiH-VEIbQhrpywwVvStare7hZ/view?usp=sharing)
+
 
 2. Attendees upload. [Sequence Diagram](https://drive.google.com/file/d/1kpsn9jzZEX--7sfGFqSS3mDzjwGHaA-o/view?usp=sharing)
 
