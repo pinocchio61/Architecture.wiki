@@ -26,6 +26,11 @@ Our project verifies speech authenticity for public speaking events. To do this,
 [Use Case](https://drive.google.com/file/d/14FAbUauRncI977YuhgW3A50zDiDG_nHr/view?usp=sharing)
 ![UseCase](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/UseCase.png)
 
+## Where the Smart Contract/Blockchain Fits in
+After identifying what business processes should be on-chain or off-chain, a use case diagram is created to capture the main logic in the smart contract.
+
+![](https://github.com/pinocchio61/Architecture/blob/master/images/SmartContractUC.png)
+
 ## Constraints
 
 * Blockchain must be the underlying technology
