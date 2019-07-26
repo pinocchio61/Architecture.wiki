@@ -26,8 +26,8 @@ For websites, Node.js provides server-side rendering. This leads a lighter-weigh
 The main con with Node.js is that API keeps changing for developers and to make applications more scalable, knowledge in asynchronous calls is required to be more efficient. However, API changes are subject to any backend technology choice and asynchronous calls are the backbone in understanding JavaScript.
 
 ## Decision
-Most discussions on what backend technology to use with React.js is based on developer experience. However, since our team is familiar with a wide range of programming languages and backend technologies, we have a lot of options. However, **we decided to use Node.js as our backend** for the primary reasons:
-* easier to maintain client and server codebases since their both in JavaScript
+Most discussions on what backend technology to use with React.js is based on developer experience. However, since our team is familiar with a wide range of programming languages and backend technologies, we have a lot of options. **We decided to use Node.js as our backend** for the primary reasons:
+* easier to maintain client and server codebases since they are both in JavaScript
 * server-side rendering may reduce the client-side to render fetched pages
 * is known to be highly performant/scalable and easy to use
 We anticipate there being a lot of users visiting the Pinocchio website. Also, these requests are likely to be stateless, so asynchronous calls are widely used in Node.js. Django/Flask would require more development time since each Pinocchio member would have to switch between Python and JavaScript in development. In addition, Django has a higher learning curve and can be too clunky to use (due to overloading with features).
