@@ -25,6 +25,7 @@ strongly avoided in all platforms due to privacy. Therefore, we cannot uniquely 
 We can manage 'unique users' by giving a user a cookie to recognize their previous sessions. In this case, attendees would be uniquely identified based on this cookie. 
 
 **Cookies Issues** 
+
 * Cookies can be cleared to have clean access. Cannot store previously attended events this way.
 * People can generate multiple cookies to create multiple accounts
 
@@ -34,6 +35,7 @@ This decision is discarded due to potential sybil attacks, where a user can gene
 This is easy to implement, but is susceptible to Sybil attacks, where a malicious user can create multiple accounts to manipulate the vote in their favor. There are several mitigation strategies, but do not completely mitigate the attack.
 
 #### Pinocchio Account
+
 This invenstigation is to make it difficult for a user to generate an account. A Pinocchio account per attendee would be easier to manage in our database, and we can combine this with tieing social logins (Facebook) or phone numbers to try to mitigate one user generating multiple accounts.
 
 **Pinocchio Account issues**
@@ -59,6 +61,7 @@ For the first reason, where a good user can suddenly turn bad due to their accou
 Put a cost to creating an account. Users will be not willing to create multiple accounts due to this cost.
 
 **Identity cost issues**
+
 If each account has some monetary value, how would we define this value that would incentivize people to not create multiple accounts?
 
 We cannot identify a cost threshold that would limit large organizations resources to manipulate the vote. Therefore, we discarded this approach.
@@ -77,6 +80,7 @@ An established account can potentially create multiple new accounts by approving
 An attendee gets a Pinocchio generated QR code if their device location is recognized by Pinocchio to be at the event location. The attendee is only checked in if that QR code is scanned by the event organizer.
 
 **Attendence validation II issues**
+
 * An attendee can have multiple accounts to generate multiple QR codes.
 * Organizer has to be trusted to not create multiple attendees.
 
