@@ -10,13 +10,9 @@
 
 The client-side WebApp provides a user interface to communicate with other system elements. This is achieved by communicating, via HTTP/HTTPS, from self-hosted servers to third-party services, such as a transcription provider. The WebApp is used by attendees to upload audio, edit transcriptions, and vote on transcriptions. It interacts directly with both blockchain and distributed file system via corresponding providers.
 
-**Browser**
-
-Visitors are able to access our search service by any browser to query the context of a quote or check the authenticity of a speech.
-
 **Backend Server**
 
-This is a self-hosted server that performs functions, for example, machine-transcription, event management and etc. It will persist the data in some s
+This is a self-hosted server that performs functions, for example, machine-transcription, event management and etc.
 
 **Transcription Provider**
 
@@ -28,7 +24,7 @@ This is a self-hosted service to provide search capability to end users. The ser
 
 **Key Management**
 
-This client-side key management application manages end-user identities, such as private/public key pairs. The end users will use their keys to sign the message written to the blockchain. It also provides a Dapp browser to interact with the WebApp.
+This client-side key management application manages end-user identities, such as private/public key pairs. The end users will use their keys to sign the message written to the blockchain. It also provides a Dapp browser to interact with the WebApp. The implementation could be MetaMask and Cipher Browser.
 
 **Blockchain Provider and Blockchain network**
 
@@ -36,4 +32,4 @@ Rather than hosting a blockchain node on our own servers, a blockchain provider 
 
 **Storage Provider and Distributed File System**
 
-The distributed file system provides storage for both audio and transcription files. The Audio Service, Search Service, Web, and Mobile applications can retrieve a file by its corresponding hash.
+The distributed file system provides storage for transcription files. Different applications can retrieve a file by its corresponding hash.
