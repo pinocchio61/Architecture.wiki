@@ -1,6 +1,6 @@
 ### [[System Overview]]
 ### Views
-#### Component and Connector Views
+#### C&C Views
 * [[Top Level C and C View]]
 * [[Data Flow Diagram And Threat Model Analysis]]
 
