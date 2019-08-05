@@ -5,7 +5,6 @@
 * [[Data Flow Diagram And Threat Model Analysis]]
 
 #### Module Views
-* [[Module View]]
 * [[Smart Contract Class Diagram]]
 
 #### Allocation Views
