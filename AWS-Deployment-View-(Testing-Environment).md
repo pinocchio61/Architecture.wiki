@@ -1,6 +1,6 @@
 This view is an AWS infrastructure in the testing environment.
 
-![](https://github.com/pinocchio61/Architecture/blob/master/images/AWSPhysicalDeployment.png)
+![](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/AWSPhysicalDeployment.png)
 
 1. The client visits various services from the EC2
 2. The EC2 instance initializes "sensitive" parameters in runtime from AWS Secrets Manager
