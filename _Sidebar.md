@@ -20,7 +20,7 @@
 * [[Backend server]]
 * [[Backend Database: SQL vs NoSQL?]]
 * [[Front end library to interact with smart contract]]
-* [[Who will upload?]]
+* [[Who will upload]]
 * [[Web App vs Mobile App]]
 * [[Identity Management]]
 * [[GPS Locator]]
