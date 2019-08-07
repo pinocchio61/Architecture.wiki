@@ -8,7 +8,7 @@ Since security is a big concern in our system design, we conducted a threat mode
 
 1. Sketch and refine the Data Flow Diagram in our system;
 2. Identify the highly vulnerable components(marked red);
-![](https://github.com/pinocchio61/Architecture/blob/master/images/ThreatModel.png)
+![](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/ThreatModel.png)
 3. Conduct a threat analysis by listing potential threats, corresponding consequences and mitigation techniques, refer to [STRIDE Analysis](https://docs.google.com/spreadsheets/d/1_a7A0Uh5i-tYS53Drfhjf6nYtUZZ9ABjtIzJGwaBUBE/edit?usp=sharing)
 
 ![](https://raw.githubusercontent.com/wiki/pinocchio61/Architecture/images/ThreatModelAnalysis.png)
