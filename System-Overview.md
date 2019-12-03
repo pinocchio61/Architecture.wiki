@@ -65,3 +65,12 @@ After identifying what business processes should be on-chain or off-chain, a use
 * Artifacts: System
 * Response: Search results will appear
 * Response measure: Latency: Maximum time to return an acceptable result should not be more than 8 seconds under normal load
+
+### Extensibility (New Framework)
+* Priority: High
+* Stimulus: The developer wants to add a new plug-in to execute speech-to-text, difference establishment and difference resolution
+* Source: Developers
+* Environment: Development time
+* Artifacts: Programs
+* Response: The new plugin can function properly in the framework
+* Response measure: It takes X developers X days to integrate a new plugin.
