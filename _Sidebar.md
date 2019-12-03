@@ -3,6 +3,7 @@
 #### C&C Views
 * [[Top Level C and C View]]
 * [[Data Flow Diagram And Threat Model Analysis]]
+* [[New Framework Diagram]]
 
 #### Module Views
 * [[Smart Contract Class Diagram]]
